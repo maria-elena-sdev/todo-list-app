@@ -1,0 +1,178 @@
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #FBE8CE;
+    font-family: Verdana, sans-serif;
+    padding: 10px;
+}
+ 
+.title-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    justify-content: center;    
+    gap: 5px;
+    font-size: 20px;
+    white-space: nowrap;
+    overflow: visible;
+}
+
+
+#username {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: inherit;
+    font-weight: bold;
+    text-align: right;
+    width: 120px;
+    text-align: right;
+    color: #3b2f2f;
+    min-width: 60px;  
+}
+
+
+#username::placeholder {
+    color: #3b2f2f;
+    font-weight: normal;
+}
+
+.title-text {
+    color: #3b2f2f; 
+}
+
+.title-row i {
+    font-size: 40px;
+    color: #FBE8CE;
+    cursor: default;
+    padding: 20px;
+    position: absolute;
+    left: 20px;
+}
+
+.app {
+    width: 100%;
+    width: 600px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.app-header {
+    background: #9AB17A;
+    padding: 15px;
+    position: relative;
+    overflow: visible;
+}
+
+.app-body {
+    background: #C3CC9B;
+    padding: 20px;
+}
+
+.input-item {
+    background: #fffaf0;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+#task {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+#task-list {
+    list-style: none;
+    padding: 0;
+}
+
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fffaf0;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+li span {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    gap: 10px;
+}
+
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.right {
+    display: flex;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+
+.material-symbols-outlined {
+    cursor: pointer;
+}
+
+@media (max-width: 480px) {
+
+    .app {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    body {
+        padding: 10px;
+    }
+
+    .title-row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .title-row i {
+        position: static;
+    }
+
+    li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .right {
+        align-self: flex-end;
+    }
+
+    li span {
+        max-width: 100%;
+    }
+}
