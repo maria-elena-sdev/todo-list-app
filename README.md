@@ -33,15 +33,6 @@ You can run the project locally by simply opening the `index.html` file in your 
 
 ---
 
-## 📂 Project Structure
-
-project-folder/
-- index.html
-- style.css
-- script.js
-
----
-
 ## ⚙️ How It Works
 
 - The user types a task and presses Enter  
@@ -105,4 +96,5 @@ The app adapts to smaller screens:
 
 ## 📄 License
 
-This project is open source and available under the MIT License.
+This project is licensed under the GNU GPL v3 License.
+See the LICENSE file for more information.
